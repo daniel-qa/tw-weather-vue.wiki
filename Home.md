@@ -1,3 +1,11 @@
+
+| Item | Status |
+|------|------|
+| 建立 vue2 專案 | ok |
+| 上傳 git hub | |
+| Git Hub Page 檢視 | |
+
+
 1  新建一個  vue 專案
 
 ```
