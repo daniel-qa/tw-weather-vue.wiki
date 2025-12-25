@@ -11,3 +11,25 @@ vue create vue2-hello-world
 ```
 npm run serve
 ```
+
+2 修改成 hello world
+
+/src/app.vue
+
+```
+<template>
+  <div id="app">
+    <h1>{{ message }}</h1>
+  </div>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      message: 'Hello Vue 2!'
+    }
+  }
+}
+</script>
+```
