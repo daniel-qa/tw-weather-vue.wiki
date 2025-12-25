@@ -5,3 +5,9 @@
 ```
 vue create vue2-hello-world
 ```
+
+啟動
+
+```
+npm run serve
+```
