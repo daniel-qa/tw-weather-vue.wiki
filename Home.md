@@ -6,6 +6,7 @@
 | 地點清單 |進行中 |
 | 台灣 Map |   |
 | 背景音樂 |   |
+| 搜尋功能 |   |
 
 
 * [鑲入即時影片](https://github.com/daniel-qa/tw-weather-vue/wiki/%E9%91%B2%E5%85%A5%E5%8D%B3%E6%99%82%E5%BD%B1%E7%89%87)
