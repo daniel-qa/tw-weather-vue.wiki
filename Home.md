@@ -3,7 +3,7 @@
 |------|------|
 | 建立 vue2 專案 | ok |
 | 上傳 git hub | ok |
-| Git Hub Page 檢視 | |
+| Git Hub Page 檢視 | ok  |
 
 
 1  新建一個  vue 專案
