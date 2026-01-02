@@ -1,6 +1,14 @@
 
 | Item | Status |
 |------|------|
+| 鑲入即時影片 |   |
+| 台灣 Map |   |
+
+***
+* 前置
+
+| Item | Status |
+|------|------|
 | 建立 vue2 專案 | ok |
 | 上傳 git hub | ok |
 | Git Hub Page 檢視 | ok  |
