@@ -2,7 +2,7 @@
 | Item | Status |
 |------|------|
 | 建立 vue2 專案 | ok |
-| 上傳 git hub | |
+| 上傳 git hub | ok |
 | Git Hub Page 檢視 | |
 
 
