@@ -5,7 +5,7 @@
 | 封裝影片組件 | OK   |
 | 地點清單 | OK |
 | 搜尋功能 | OK  |
-| 台灣 Map |   |
+| 台灣 Map | 進行中  |
 | 背景音樂 |   |
 
 * [台灣 MAP](https://github.com/daniel-qa/tw-weather-vue/wiki/%E5%8F%B0%E7%81%A3-MAP)
